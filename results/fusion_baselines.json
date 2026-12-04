@@ -1,0 +1,1118 @@
+{
+ "folds": 5,
+ "seeds": [
+  0,
+  1,
+  2,
+  3,
+  4
+ ],
+ "mean_sd": {
+  "character model alone": {
+   "roc_auc": {
+    "mean": 0.9987813165796731,
+    "sd": 0.000277752842141448
+   },
+   "recall_at_0.1pct_fpr": {
+    "mean": 0.9540399239543726,
+    "sd": 0.013425859686017701
+   },
+   "recall_at_1pct_fpr": {
+    "mean": 0.9858365019011407,
+    "sd": 0.004172641097379107
+   },
+   "ece_as_output": {
+    "mean": 0.042914054852832145,
+    "sd": 0.0022422450717558312
+   },
+   "ece_after_isotonic": {
+    "mean": 0.0021252266399282155,
+    "sd": 0.00039126137239494464
+   }
+  },
+  "structure-token model alone": {
+   "roc_auc": {
+    "mean": 0.9991010125788735,
+    "sd": 0.00011114969287934684
+   },
+   "recall_at_0.1pct_fpr": {
+    "mean": 0.96782319391635,
+    "sd": 0.014694115772678387
+   },
+   "recall_at_1pct_fpr": {
+    "mean": 0.9931558935361217,
+    "sd": 0.0009111354331122035
+   },
+   "ece_as_output": {
+    "mean": 0.03403723057261203,
+    "sd": 0.000863655344756224
+   },
+   "ece_after_isotonic": {
+    "mean": 0.001745678298492905,
+    "sd": 0.00033235561901537005
+   }
+  },
+  "boosted trees alone": {
+   "roc_auc": {
+    "mean": 0.9983851604272,
+    "sd": 0.00018487724645019991
+   },
+   "recall_at_0.1pct_fpr": {
+    "mean": 0.5490019011406844,
+    "sd": 0.035839306856369366
+   },
+   "recall_at_1pct_fpr": {
+    "mean": 0.994106463878327,
+    "sd": 0.001757591453146419
+   },
+   "ece_as_output": {
+    "mean": 0.005541264431013397,
+    "sd": 0.0010863145339896903
+   },
+   "ece_after_isotonic": {
+    "mean": 0.0017808670269478608,
+    "sd": 0.00022360188398656277
+   }
+  },
+  "Isolation Forest alone": {
+   "roc_auc": {
+    "mean": 0.9150433974542432,
+    "sd": 0.0076226510787296385
+   },
+   "recall_at_0.1pct_fpr": {
+    "mean": 0.08127376425855513,
+    "sd": 0.009908584476896095
+   },
+   "recall_at_1pct_fpr": {
+    "mean": 0.16116920152091255,
+    "sd": 0.022063293602508572
+   },
+   "ece_as_output": {
+    "mean": 0.28356415988326034,
+    "sd": 0.013025235802731197
+   },
+   "ece_after_isotonic": {
+    "mean": 0.0049269799928243945,
+    "sd": 0.000840657545737545
+   }
+  },
+  "mean of calibrated probabilities (4 bases)": {
+   "roc_auc": {
+    "mean": 0.9997196924785694,
+    "sd": 0.00010257056830172137
+   },
+   "recall_at_0.1pct_fpr": {
+    "mean": 0.9874049429657795,
+    "sd": 0.0052470062181130435
+   },
+   "recall_at_1pct_fpr": {
+    "mean": 0.9980038022813688,
+    "sd": 0.0006846416488064759
+   },
+   "ece_as_output": {
+    "mean": 0.05789284747491867,
+    "sd": 0.0022574952248751493
+   },
+   "ece_after_isotonic": {
+    "mean": 0.001620498360835377,
+    "sd": 0.00039369935071485035
+   }
+  },
+  "mean of calibrated probabilities (3 supervised bases)": {
+   "roc_auc": {
+    "mean": 0.9997411484525124,
+    "sd": 0.00012736560024728026
+   },
+   "recall_at_0.1pct_fpr": {
+    "mean": 0.9890209125475286,
+    "sd": 0.00332444905211285
+   },
+   "recall_at_1pct_fpr": {
+    "mean": 0.9990494296577946,
+    "sd": 0.00037574591969681857
+   },
+   "ece_as_output": {
+    "mean": 0.009308561135999177,
+    "sd": 0.0008691662608986509
+   },
+   "ece_after_isotonic": {
+    "mean": 0.0016000556595564177,
+    "sd": 0.0002962294638304871
+   }
+  },
+  "mean of logits (4 bases)": {
+   "roc_auc": {
+    "mean": 0.999706206190859,
+    "sd": 8.799225563301131e-05
+   },
+   "recall_at_0.1pct_fpr": {
+    "mean": 0.9899239543726235,
+    "sd": 0.0036915004849265693
+   },
+   "recall_at_1pct_fpr": {
+    "mean": 0.9982889733840304,
+    "sd": 0.0005419084720052849
+   },
+   "ece_after_isotonic": {
+    "mean": 0.0014599892490572129,
+    "sd": 0.0002970540750219326
+   }
+  },
+  "maximum of calibrated probabilities": {
+   "roc_auc": {
+    "mean": 0.9992320822601087,
+    "sd": 0.00016461517145625721
+   },
+   "recall_at_0.1pct_fpr": {
+    "mean": 0.8724334600760455,
+    "sd": 0.14866499257410826
+   },
+   "recall_at_1pct_fpr": {
+    "mean": 0.9970057034220531,
+    "sd": 0.0014416113011504954
+   },
+   "ece_as_output": {
+    "mean": 0.10673834726829308,
+    "sd": 0.004628093216500217
+   },
+   "ece_after_isotonic": {
+    "mean": 0.0012438877940461476,
+    "sd": 0.00029528233827470687
+   }
+  },
+  "rank fusion (mean of empirical CDFs)": {
+   "roc_auc": {
+    "mean": 0.9967693526809036,
+    "sd": 0.00027809469060132233
+   },
+   "recall_at_0.1pct_fpr": {
+    "mean": 0.8435836501901142,
+    "sd": 0.007120162106602226
+   },
+   "recall_at_1pct_fpr": {
+    "mean": 0.9076045627376426,
+    "sd": 0.01131912365526881
+   },
+   "ece_as_output": {
+    "mean": 0.25632596580869216,
+    "sd": 0.002968888538514271
+   },
+   "ece_after_isotonic": {
+    "mean": 0.0038417398255256403,
+    "sd": 0.0003468491608332218
+   }
+  },
+  "logistic stacking on calibrated logits (CARTA meta without context)": {
+   "roc_auc": {
+    "mean": 0.999681215389927,
+    "sd": 0.0001795251972753278
+   },
+   "recall_at_0.1pct_fpr": {
+    "mean": 0.991967680608365,
+    "sd": 0.0027987396426686793
+   },
+   "recall_at_1pct_fpr": {
+    "mean": 0.9984315589353614,
+    "sd": 0.0005470943171683099
+   },
+   "ece_as_output": {
+    "mean": 0.0011769958930514933,
+    "sd": 0.0003319800882757344
+   },
+   "ece_after_isotonic": {
+    "mean": 0.0014914841789687627,
+    "sd": 0.0002570108609374505
+   }
+  },
+  "logistic stacking on raw logits": {
+   "roc_auc": {
+    "mean": 0.9996280567025998,
+    "sd": 0.00011131213186870902
+   },
+   "recall_at_0.1pct_fpr": {
+    "mean": 0.9894011406844105,
+    "sd": 0.006526740154476166
+   },
+   "recall_at_1pct_fpr": {
+    "mean": 0.998384030418251,
+    "sd": 0.0007773492031271767
+   },
+   "ece_as_output": {
+    "mean": 0.0022097323647182698,
+    "sd": 0.0003889107389500006
+   },
+   "ece_after_isotonic": {
+    "mean": 0.001374553388318461,
+    "sd": 0.00018916013665897533
+   }
+  },
+  "boosted-tree stacking on raw scores": {
+   "roc_auc": {
+    "mean": 0.9995758974201726,
+    "sd": 0.0002483782883782978
+   },
+   "recall_at_0.1pct_fpr": {
+    "mean": 0.9929182509505704,
+    "sd": 0.0021870865712630455
+   },
+   "recall_at_1pct_fpr": {
+    "mean": 0.9986692015209127,
+    "sd": 0.0007626809190057872
+   },
+   "ece_as_output": {
+    "mean": 0.0014322319470559289,
+    "sd": 0.0002808264344784398
+   },
+   "ece_after_isotonic": {
+    "mean": 0.0011559215596492717,
+    "sd": 0.00029514086074049336
+   }
+  },
+  "maximum of calibrated probabilities, without boosted trees (diagnostic)": {
+   "roc_auc": {
+    "mean": 0.9984242507870313,
+    "sd": 0.0001890980473538622
+   },
+   "recall_at_0.1pct_fpr": {
+    "mean": 0.9388307984790873,
+    "sd": 0.04758391495829115
+   },
+   "recall_at_1pct_fpr": {
+    "mean": 0.9868346007604563,
+    "sd": 0.0015994599496638332
+   },
+   "ece_as_output": {
+    "mean": 0.10358129374274919,
+    "sd": 0.004426580472553909
+   },
+   "ece_after_isotonic": {
+    "mean": 0.001981858701760273,
+    "sd": 0.000547724089710711
+   }
+  },
+  "rank fusion, without Isolation Forest (diagnostic)": {
+   "roc_auc": {
+    "mean": 0.9995494926884447,
+    "sd": 7.605046440966705e-05
+   },
+   "recall_at_0.1pct_fpr": {
+    "mean": 0.9883079847908747,
+    "sd": 0.0054771331904516956
+   },
+   "recall_at_1pct_fpr": {
+    "mean": 0.9957224334600759,
+    "sd": 0.0007514918393936107
+   },
+   "ece_as_output": {
+    "mean": 0.27816495263247776,
+    "sd": 0.0004525365409211845
+   },
+   "ece_after_isotonic": {
+    "mean": 0.001149302030491544,
+    "sd": 0.0002444530622694274
+   }
+  },
+  "CARTA stack, fitted on training out-of-fold scores (Table 7)": {
+   "roc_auc": {
+    "mean": 0.9997794466703918,
+    "sd": 0.0001190161111347133
+   },
+   "recall_at_0.1pct_fpr": {
+    "mean": 0.9932509505703422,
+    "sd": 0.0033506761847936265
+   },
+   "recall_at_1pct_fpr": {
+    "mean": 0.9988593155893536,
+    "sd": 0.0004870223748079489
+   },
+   "ece_as_output": {
+    "mean": 0.0013620122823521535,
+    "sd": 0.00034660881192636613
+   },
+   "ece_after_isotonic": {
+    "mean": 0.0015694449304688677,
+    "sd": 0.0004659627817718957
+   }
+  },
+  "prior pipeline, 0.6/0.4 fusion": {
+   "roc_auc": {
+    "mean": 0.9976465803317115,
+    "sd": 0.00034948251736246605
+   },
+   "recall_at_0.1pct_fpr": {
+    "mean": 0.8336977186311787,
+    "sd": 0.02218708864276349
+   },
+   "recall_at_1pct_fpr": {
+    "mean": 0.9511406844106464,
+    "sd": 0.01062052339290209
+   },
+   "ece_as_output": {
+    "mean": 0.3030482059334395,
+    "sd": 0.0024579577606842025
+   },
+   "ece_after_isotonic": {
+    "mean": 0.0031939352401346233,
+    "sd": 0.0007420666269710812
+   }
+  },
+  "prior NLP branch": {
+   "roc_auc": {
+    "mean": 0.9985820573885549,
+    "sd": 0.0001791002147344979
+   },
+   "recall_at_0.1pct_fpr": {
+    "mean": 0.9325570342205323,
+    "sd": 0.006951604166568882
+   },
+   "recall_at_1pct_fpr": {
+    "mean": 0.9811787072243346,
+    "sd": 0.0025891047908678474
+   },
+   "ece_as_output": {
+    "mean": 0.1004174774021955,
+    "sd": 0.0009461461322334331
+   },
+   "ece_after_isotonic": {
+    "mean": 0.002508712390553566,
+    "sd": 0.0008210289267640865
+   }
+  },
+  "prior ML branch": {
+   "roc_auc": {
+    "mean": 0.9188770181164851,
+    "sd": 0.005790250097582169
+   },
+   "recall_at_0.1pct_fpr": {
+    "mean": 0.09106463878326995,
+    "sd": 0.016036385092082103
+   },
+   "recall_at_1pct_fpr": {
+    "mean": 0.3292300380228137,
+    "sd": 0.008911755385157047
+   },
+   "ece_as_output": {
+    "mean": 0.3821979242376765,
+    "sd": 0.002202972493844473
+   },
+   "ece_after_isotonic": {
+    "mean": 0.005354844629367332,
+    "sd": 0.0009144442500333594
+   }
+  },
+  "prior ML and NLP branches, logistic stacking (cross-fitted)": {
+   "roc_auc": {
+    "mean": 0.9985700020669512,
+    "sd": 0.00011513165634132644
+   },
+   "recall_at_0.1pct_fpr": {
+    "mean": 0.9404467680608365,
+    "sd": 0.013108740692262338
+   },
+   "recall_at_1pct_fpr": {
+    "mean": 0.9834125475285171,
+    "sd": 0.0025395532333446196
+   },
+   "ece_as_output": {
+    "mean": 0.0030209335004102384,
+    "sd": 0.0002914733280736248
+   },
+   "ece_after_isotonic": {
+    "mean": 0.0026360489238413092,
+    "sd": 0.0007424326738422341
+   }
+  }
+ },
+ "per_seed": [
+  {
+   "seed": 0,
+   "results": {
+    "character model alone": {
+     "roc_auc": 0.9990777934502637,
+     "recall_at_0.1pct_fpr": 0.9634030418250951,
+     "recall_at_1pct_fpr": 0.9881178707224335,
+     "ece_as_output": 0.04368201052092043,
+     "ece_after_isotonic": 0.002049123016702242
+    },
+    "structure-token model alone": {
+     "roc_auc": 0.998966226360667,
+     "recall_at_0.1pct_fpr": 0.9481939163498099,
+     "recall_at_1pct_fpr": 0.9928707224334601,
+     "ece_as_output": 0.034474118106047905,
+     "ece_after_isotonic": 0.0012625107609093788
+    },
+    "boosted trees alone": {
+     "roc_auc": 0.9984373935293076,
+     "recall_at_0.1pct_fpr": 0.5541825095057035,
+     "recall_at_1pct_fpr": 0.9940589353612167,
+     "ece_as_output": 0.005335194198404436,
+     "ece_after_isotonic": 0.0017162160422103398
+    },
+    "Isolation Forest alone": {
+     "roc_auc": 0.9077777550640301,
+     "recall_at_0.1pct_fpr": 0.0841254752851711,
+     "recall_at_1pct_fpr": 0.15684410646387834,
+     "ece_as_output": 0.2709429543815011,
+     "ece_after_isotonic": 0.004551019319375598
+    },
+    "mean of calibrated probabilities (4 bases)": {
+     "roc_auc": 0.9998216686881901,
+     "recall_at_0.1pct_fpr": 0.9900190114068441,
+     "recall_at_1pct_fpr": 0.997861216730038,
+     "ece_as_output": 0.06016615776652301,
+     "ece_after_isotonic": 0.0014195962071485325
+    },
+    "mean of calibrated probabilities (3 supervised bases)": {
+     "roc_auc": 0.9997273498507706,
+     "recall_at_0.1pct_fpr": 0.9912072243346007,
+     "recall_at_1pct_fpr": 0.9988117870722434,
+     "ece_as_output": 0.00896167510833529,
+     "ece_after_isotonic": 0.001533564237154751
+    },
+    "mean of logits (4 bases)": {
+     "roc_auc": 0.9996947840149728,
+     "recall_at_0.1pct_fpr": 0.9895437262357415,
+     "recall_at_1pct_fpr": 0.9983365019011406,
+     "ece_as_output": null,
+     "ece_after_isotonic": 0.0012977002091806257
+    },
+    "maximum of calibrated probabilities": {
+     "roc_auc": 0.9989457272033471,
+     "recall_at_0.1pct_fpr": 0.6076520912547528,
+     "recall_at_1pct_fpr": 0.9966730038022814,
+     "ece_as_output": 0.11121298514070074,
+     "ece_after_isotonic": 0.0011533749343888954
+    },
+    "rank fusion (mean of empirical CDFs)": {
+     "roc_auc": 0.9966925944096925,
+     "recall_at_0.1pct_fpr": 0.846245247148289,
+     "recall_at_1pct_fpr": 0.9104087452471483,
+     "ece_as_output": 0.2581917982581158,
+     "ece_after_isotonic": 0.004085534505953012
+    },
+    "logistic stacking on calibrated logits (CARTA meta without context)": {
+     "roc_auc": 0.999582294179375,
+     "recall_at_0.1pct_fpr": 0.9940589353612167,
+     "recall_at_1pct_fpr": 0.997861216730038,
+     "ece_as_output": 0.0014201886263732933,
+     "ece_after_isotonic": 0.0011584934164013507
+    },
+    "logistic stacking on raw logits": {
+     "roc_auc": 0.999551630619949,
+     "recall_at_0.1pct_fpr": 0.9840779467680608,
+     "recall_at_1pct_fpr": 0.9983365019011406,
+     "ece_as_output": 0.0026548313787078314,
+     "ece_after_isotonic": 0.0012106810984031443
+    },
+    "boosted-tree stacking on raw scores": {
+     "roc_auc": 0.9997127420717663,
+     "recall_at_0.1pct_fpr": 0.9938212927756654,
+     "recall_at_1pct_fpr": 0.9983365019011406,
+     "ece_as_output": 0.0014391571536989738,
+     "ece_after_isotonic": 0.0012834962685250207
+    },
+    "maximum of calibrated probabilities, without boosted trees (diagnostic)": {
+     "roc_auc": 0.998147495127901,
+     "recall_at_0.1pct_fpr": 0.8559885931558935,
+     "recall_at_1pct_fpr": 0.9869296577946768,
+     "ece_as_output": 0.10795633378444831,
+     "ece_after_isotonic": 0.002023073064258488
+    },
+    "rank fusion, without Isolation Forest (diagnostic)": {
+     "roc_auc": 0.9995701849126202,
+     "recall_at_0.1pct_fpr": 0.9888307984790875,
+     "recall_at_1pct_fpr": 0.9959600760456274,
+     "ece_as_output": 0.27787730223538504,
+     "ece_after_isotonic": 0.0014778934669133533
+    },
+    "CARTA stack, fitted on training out-of-fold scores (Table 7)": {
+     "roc_auc": 0.9998043920438284,
+     "recall_at_0.1pct_fpr": 0.9933460076045627,
+     "recall_at_1pct_fpr": 0.9988117870722434,
+     "ece_as_output": 0.001187630416229648,
+     "ece_after_isotonic": 0.00160922797481532
+    },
+    "prior pipeline, 0.6/0.4 fusion": {
+     "roc_auc": 0.9978980697857185,
+     "recall_at_0.1pct_fpr": 0.8324619771863118,
+     "recall_at_1pct_fpr": 0.965541825095057,
+     "ece_as_output": 0.30621964331651297,
+     "ece_after_isotonic": 0.0029614976208183624
+    },
+    "prior NLP branch": {
+     "roc_auc": 0.9988456589485352,
+     "recall_at_0.1pct_fpr": 0.9241920152091255,
+     "recall_at_1pct_fpr": 0.9850285171102662,
+     "ece_as_output": 0.10168736794654605,
+     "ece_after_isotonic": 0.0017248376859691382
+    },
+    "prior ML branch": {
+     "roc_auc": 0.9142291408297786,
+     "recall_at_0.1pct_fpr": 0.08816539923954372,
+     "recall_at_1pct_fpr": 0.31630228136882127,
+     "ece_as_output": 0.38167945748712545,
+     "ece_after_isotonic": 0.005206344907438015
+    },
+    "prior ML and NLP branches, logistic stacking (cross-fitted)": {
+     "roc_auc": 0.9984792436094871,
+     "recall_at_0.1pct_fpr": 0.9493821292775665,
+     "recall_at_1pct_fpr": 0.9871673003802282,
+     "ece_as_output": 0.0031227425211968604,
+     "ece_after_isotonic": 0.0020194942096058936
+    }
+   }
+  },
+  {
+   "seed": 1,
+   "results": {
+    "character model alone": {
+     "roc_auc": 0.9988893545207173,
+     "recall_at_0.1pct_fpr": 0.9553231939163498,
+     "recall_at_1pct_fpr": 0.9824144486692015,
+     "ece_as_output": 0.04295930108487371,
+     "ece_after_isotonic": 0.0015474971199412406
+    },
+    "structure-token model alone": {
+     "roc_auc": 0.9992546483684714,
+     "recall_at_0.1pct_fpr": 0.9793250950570342,
+     "recall_at_1pct_fpr": 0.9945342205323194,
+     "ece_as_output": 0.033531552114475116,
+     "ece_after_isotonic": 0.001801785577346098
+    },
+    "boosted trees alone": {
+     "roc_auc": 0.9980638375558191,
+     "recall_at_0.1pct_fpr": 0.5636882129277566,
+     "recall_at_1pct_fpr": 0.9928707224334601,
+     "ece_as_output": 0.006350847306352131,
+     "ece_after_isotonic": 0.0016318127214796894
+    },
+    "Isolation Forest alone": {
+     "roc_auc": 0.9273274351408934,
+     "recall_at_0.1pct_fpr": 0.06939163498098859,
+     "recall_at_1pct_fpr": 0.1998574144486692,
+     "ece_as_output": 0.2986576657483171,
+     "ece_after_isotonic": 0.004216383740212556
+    },
+    "mean of calibrated probabilities (4 bases)": {
+     "roc_auc": 0.9996745261912223,
+     "recall_at_0.1pct_fpr": 0.9845532319391636,
+     "recall_at_1pct_fpr": 0.9976235741444867,
+     "ece_as_output": 0.05427593469314751,
+     "ece_after_isotonic": 0.0016362802929063564
+    },
+    "mean of calibrated probabilities (3 supervised bases)": {
+     "roc_auc": 0.9995923024244655,
+     "recall_at_0.1pct_fpr": 0.9874049429657795,
+     "recall_at_1pct_fpr": 0.9995247148288974,
+     "ece_as_output": 0.00994164192153275,
+     "ece_after_isotonic": 0.0012948927434065164
+    },
+    "mean of logits (4 bases)": {
+     "roc_auc": 0.9996991989996867,
+     "recall_at_0.1pct_fpr": 0.9885931558935361,
+     "recall_at_1pct_fpr": 0.9983365019011406,
+     "ece_as_output": null,
+     "ece_after_isotonic": 0.0015555336869504418
+    },
+    "maximum of calibrated probabilities": {
+     "roc_auc": 0.9993394132357551,
+     "recall_at_0.1pct_fpr": 0.9284695817490495,
+     "recall_at_1pct_fpr": 0.997148288973384,
+     "ece_as_output": 0.09935360933783523,
+     "ece_after_isotonic": 0.0008640073798738264
+    },
+    "rank fusion (mean of empirical CDFs)": {
+     "roc_auc": 0.9970826036541878,
+     "recall_at_0.1pct_fpr": 0.8324619771863118,
+     "recall_at_1pct_fpr": 0.9163498098859315,
+     "ece_as_output": 0.251330051494388,
+     "ece_after_isotonic": 0.004156695809466913
+    },
+    "logistic stacking on calibrated logits (CARTA meta without context)": {
+     "roc_auc": 0.9994887277348489,
+     "recall_at_0.1pct_fpr": 0.9885931558935361,
+     "recall_at_1pct_fpr": 0.998574144486692,
+     "ece_as_output": 0.001145388275185148,
+     "ece_after_isotonic": 0.0016932438595495336
+    },
+    "logistic stacking on raw logits": {
+     "roc_auc": 0.9995457818299103,
+     "recall_at_0.1pct_fpr": 0.9807509505703422,
+     "recall_at_1pct_fpr": 0.9990494296577946,
+     "ece_as_output": 0.002449003927955868,
+     "ece_after_isotonic": 0.0014261653728461264
+    },
+    "boosted-tree stacking on raw scores": {
+     "roc_auc": 0.9995634559648573,
+     "recall_at_0.1pct_fpr": 0.9900190114068441,
+     "recall_at_1pct_fpr": 0.9995247148288974,
+     "ece_as_output": 0.0016945624032346244,
+     "ece_after_isotonic": 0.0010519468123698877
+    },
+    "maximum of calibrated probabilities, without boosted trees (diagnostic)": {
+     "roc_auc": 0.9986213464936787,
+     "recall_at_0.1pct_fpr": 0.9702946768060836,
+     "recall_at_1pct_fpr": 0.9845532319391636,
+     "ece_as_output": 0.09652131702426371,
+     "ece_after_isotonic": 0.002600963477312244
+    },
+    "rank fusion, without Isolation Forest (diagnostic)": {
+     "roc_auc": 0.9995687085190184,
+     "recall_at_0.1pct_fpr": 0.9790874524714829,
+     "recall_at_1pct_fpr": 0.9969106463878327,
+     "ece_as_output": 0.2775300210347336,
+     "ece_after_isotonic": 0.0012594566466041634
+    },
+    "CARTA stack, fitted on training out-of-fold scores (Table 7)": {
+     "roc_auc": 0.9998022342377948,
+     "recall_at_0.1pct_fpr": 0.9888307984790875,
+     "recall_at_1pct_fpr": 0.999287072243346,
+     "ece_as_output": 0.0019037760999713745,
+     "ece_after_isotonic": 0.0022554626111537307
+    },
+    "prior pipeline, 0.6/0.4 fusion": {
+     "roc_auc": 0.9976580422566563,
+     "recall_at_0.1pct_fpr": 0.8334125475285171,
+     "recall_at_1pct_fpr": 0.9524714828897338,
+     "ece_as_output": 0.302921423452318,
+     "ece_after_isotonic": 0.004012065022632461
+    },
+    "prior NLP branch": {
+     "roc_auc": 0.9985189216875405,
+     "recall_at_0.1pct_fpr": 0.9270437262357415,
+     "recall_at_1pct_fpr": 0.9809885931558935,
+     "ece_as_output": 0.0999184466334766,
+     "ece_after_isotonic": 0.0018209482058908315
+    },
+    "prior ML branch": {
+     "roc_auc": 0.9267744263643013,
+     "recall_at_0.1pct_fpr": 0.08032319391634982,
+     "recall_at_1pct_fpr": 0.3293726235741445,
+     "ece_as_output": 0.38442753630208165,
+     "ece_after_isotonic": 0.0038724945131894
+    },
+    "prior ML and NLP branches, logistic stacking (cross-fitted)": {
+     "roc_auc": 0.9984400907868496,
+     "recall_at_0.1pct_fpr": 0.9265684410646388,
+     "recall_at_1pct_fpr": 0.9847908745247148,
+     "ece_as_output": 0.002797946476207208,
+     "ece_after_isotonic": 0.003189407825682227
+    }
+   }
+  },
+  {
+   "seed": 2,
+   "results": {
+    "character model alone": {
+     "roc_auc": 0.9989631742008167,
+     "recall_at_0.1pct_fpr": 0.9679182509505704,
+     "recall_at_1pct_fpr": 0.9914448669201521,
+     "ece_as_output": 0.03907545351186076,
+     "ece_after_isotonic": 0.002623444397354992
+    },
+    "structure-token model alone": {
+     "roc_auc": 0.9990849340847041,
+     "recall_at_0.1pct_fpr": 0.971245247148289,
+     "recall_at_1pct_fpr": 0.9923954372623575,
+     "ece_as_output": 0.03278397402274532,
+     "ece_after_isotonic": 0.0019351715398209007
+    },
+    "boosted trees alone": {
+     "roc_auc": 0.9985397331588918,
+     "recall_at_0.1pct_fpr": 0.594106463878327,
+     "recall_at_1pct_fpr": 0.9969106463878327,
+     "ece_as_output": 0.006880739373777317,
+     "ece_after_isotonic": 0.001609392268989272
+    },
+    "Isolation Forest alone": {
+     "roc_auc": 0.9097349277248549,
+     "recall_at_0.1pct_fpr": 0.07295627376425856,
+     "recall_at_1pct_fpr": 0.14472433460076045,
+     "ece_as_output": 0.26901181167128163,
+     "ece_after_isotonic": 0.004629941847911927
+    },
+    "mean of calibrated probabilities (4 bases)": {
+     "roc_auc": 0.9997378549590924,
+     "recall_at_0.1pct_fpr": 0.9907319391634981,
+     "recall_at_1pct_fpr": 0.9988117870722434,
+     "ece_as_output": 0.05904590642817215,
+     "ece_after_isotonic": 0.0012447926432225017
+    },
+    "mean of calibrated probabilities (3 supervised bases)": {
+     "roc_auc": 0.9998370004679031,
+     "recall_at_0.1pct_fpr": 0.9900190114068441,
+     "recall_at_1pct_fpr": 0.999287072243346,
+     "ece_as_output": 0.008423129266832006,
+     "ece_after_isotonic": 0.0014636306474668146
+    },
+    "mean of logits (4 bases)": {
+     "roc_auc": 0.9997918001099345,
+     "recall_at_0.1pct_fpr": 0.9945342205323194,
+     "recall_at_1pct_fpr": 0.9988117870722434,
+     "ece_as_output": null,
+     "ece_after_isotonic": 0.0015584689602450537
+    },
+    "maximum of calibrated probabilities": {
+     "roc_auc": 0.9993382633522767,
+     "recall_at_0.1pct_fpr": 0.9617395437262357,
+     "recall_at_1pct_fpr": 0.997861216730038,
+     "ece_as_output": 0.10991318413138075,
+     "ece_after_isotonic": 0.0016302870813513814
+    },
+    "rank fusion (mean of empirical CDFs)": {
+     "roc_auc": 0.9963780515920065,
+     "recall_at_0.1pct_fpr": 0.8407794676806084,
+     "recall_at_1pct_fpr": 0.8913973384030418,
+     "ece_as_output": 0.25623167643685574,
+     "ece_after_isotonic": 0.003277678108728959
+    },
+    "logistic stacking on calibrated logits (CARTA meta without context)": {
+     "roc_auc": 0.9998433319250809,
+     "recall_at_0.1pct_fpr": 0.9945342205323194,
+     "recall_at_1pct_fpr": 0.9990494296577946,
+     "ece_as_output": 0.0007975777994235564,
+     "ece_after_isotonic": 0.0013235393114821572
+    },
+    "logistic stacking on raw logits": {
+     "roc_auc": 0.9997411484525123,
+     "recall_at_0.1pct_fpr": 0.9952471482889734,
+     "recall_at_1pct_fpr": 0.9990494296577946,
+     "ece_as_output": 0.0018388112759297809,
+     "ece_after_isotonic": 0.0011745350904019567
+    },
+    "boosted-tree stacking on raw scores": {
+     "roc_auc": 0.9995651452998442,
+     "recall_at_0.1pct_fpr": 0.9950095057034221,
+     "recall_at_1pct_fpr": 0.999287072243346,
+     "ece_as_output": 0.0010426838651486942,
+     "ece_after_isotonic": 0.000896802654010385
+    },
+    "maximum of calibrated probabilities, without boosted trees (diagnostic)": {
+     "roc_auc": 0.9983389152368363,
+     "recall_at_0.1pct_fpr": 0.9588878326996197,
+     "recall_at_1pct_fpr": 0.9869296577946768,
+     "ece_as_output": 0.1066347896839219,
+     "ece_after_isotonic": 0.0024281234008462285
+    },
+    "rank fusion, without Isolation Forest (diagnostic)": {
+     "roc_auc": 0.9995781347243233,
+     "recall_at_0.1pct_fpr": 0.9935836501901141,
+     "recall_at_1pct_fpr": 0.9952471482889734,
+     "ece_as_output": 0.27848825841212516,
+     "ece_after_isotonic": 0.000826643906663265
+    },
+    "CARTA stack, fitted on training out-of-fold scores (Table 7)": {
+     "roc_auc": 0.9999378495077931,
+     "recall_at_0.1pct_fpr": 0.997861216730038,
+     "recall_at_1pct_fpr": 0.999287072243346,
+     "ece_as_output": 0.0011121726598325196,
+     "ece_after_isotonic": 0.001072267259624271
+    },
+    "prior pipeline, 0.6/0.4 fusion": {
+     "roc_auc": 0.9970802187106768,
+     "recall_at_0.1pct_fpr": 0.7984790874524715,
+     "recall_at_1pct_fpr": 0.9355988593155894,
+     "ece_as_output": 0.29936493721174756,
+     "ece_after_isotonic": 0.0037274044804888277
+    },
+    "prior NLP branch": {
+     "roc_auc": 0.9986169173128727,
+     "recall_at_0.1pct_fpr": 0.9329847908745247,
+     "recall_at_1pct_fpr": 0.9821768060836502,
+     "ece_as_output": 0.10069738502864026,
+     "ece_after_isotonic": 0.0030769801791876716
+    },
+    "prior ML branch": {
+     "roc_auc": 0.9122538113668678,
+     "recall_at_0.1pct_fpr": 0.08293726235741444,
+     "recall_at_1pct_fpr": 0.3293726235741445,
+     "ece_as_output": 0.37922993314082964,
+     "ece_after_isotonic": 0.006101339200841307
+    },
+    "prior ML and NLP branches, logistic stacking (cross-fitted)": {
+     "roc_auc": 0.9985782045690974,
+     "recall_at_0.1pct_fpr": 0.9265684410646388,
+     "recall_at_1pct_fpr": 0.9817015209125475,
+     "ece_as_output": 0.0031885202114009703,
+     "ece_after_isotonic": 0.003391917317646957
+    }
+   }
+  },
+  {
+   "seed": 3,
+   "results": {
+    "character model alone": {
+     "roc_auc": 0.9984432565154384,
+     "recall_at_0.1pct_fpr": 0.9334600760456274,
+     "recall_at_1pct_fpr": 0.9812262357414449,
+     "ece_as_output": 0.04410467727324494,
+     "ece_after_isotonic": 0.0021241366826061504
+    },
+    "structure-token model alone": {
+     "roc_auc": 0.9991603863154213,
+     "recall_at_0.1pct_fpr": 0.9574619771863118,
+     "recall_at_1pct_fpr": 0.9923954372623575,
+     "ece_as_output": 0.03448323796642495,
+     "ece_after_isotonic": 0.0021300888026800457
+    },
+    "boosted trees alone": {
+     "roc_auc": 0.9984303380714211,
+     "recall_at_0.1pct_fpr": 0.535884030418251,
+     "recall_at_1pct_fpr": 0.9923954372623575,
+     "ece_as_output": 0.004982465557811242,
+     "ece_after_isotonic": 0.0021605517421817754
+    },
+    "Isolation Forest alone": {
+     "roc_auc": 0.9146833731959606,
+     "recall_at_0.1pct_fpr": 0.093393536121673,
+     "recall_at_1pct_fpr": 0.15161596958174905,
+     "ece_as_output": 0.28776248530418463,
+     "ece_after_isotonic": 0.006372145849543083
+    },
+    "mean of calibrated probabilities (4 bases)": {
+     "roc_auc": 0.9997973223898498,
+     "recall_at_0.1pct_fpr": 0.9795627376425855,
+     "recall_at_1pct_fpr": 0.997148288973384,
+     "ece_as_output": 0.058615591409720134,
+     "ece_after_isotonic": 0.002275723494722979
+    },
+    "mean of calibrated probabilities (3 supervised bases)": {
+     "roc_auc": 0.9998992929210334,
+     "recall_at_0.1pct_fpr": 0.9840779467680608,
+     "recall_at_1pct_fpr": 0.998574144486692,
+     "ece_as_output": 0.010484862817532916,
+     "ece_after_isotonic": 0.0020840713870231534
+    },
+    "mean of logits (4 bases)": {
+     "roc_auc": 0.9997756023685896,
+     "recall_at_0.1pct_fpr": 0.9847908745247148,
+     "recall_at_1pct_fpr": 0.9973859315589354,
+     "ece_as_output": null,
+     "ece_after_isotonic": 0.0018361014195546227
+    },
+    "maximum of calibrated probabilities": {
+     "roc_auc": 0.9992902521680271,
+     "recall_at_0.1pct_fpr": 0.9272813688212928,
+     "recall_at_1pct_fpr": 0.9947718631178707,
+     "ece_as_output": 0.10731506877422818,
+     "ece_after_isotonic": 0.0014332500244518306
+    },
+    "rank fusion (mean of empirical CDFs)": {
+     "roc_auc": 0.9967049308139244,
+     "recall_at_0.1pct_fpr": 0.8498098859315589,
+     "recall_at_1pct_fpr": 0.9011406844106464,
+     "ece_as_output": 0.25883523855480617,
+     "ece_after_isotonic": 0.003891323591975016
+    },
+    "logistic stacking on calibrated logits (CARTA meta without context)": {
+     "roc_auc": 0.9998998749608188,
+     "recall_at_0.1pct_fpr": 0.9893060836501901,
+     "recall_at_1pct_fpr": 0.997861216730038,
+     "ece_as_output": 0.0015945733814657682,
+     "ece_after_isotonic": 0.0017819087807049952
+    },
+    "logistic stacking on raw logits": {
+     "roc_auc": 0.9997583825085972,
+     "recall_at_0.1pct_fpr": 0.9933460076045627,
+     "recall_at_1pct_fpr": 0.997148288973384,
+     "ece_as_output": 0.0017675829428301772,
+     "ece_after_isotonic": 0.001419243099768999
+    },
+    "boosted-tree stacking on raw scores": {
+     "roc_auc": 0.9998517218156462,
+     "recall_at_0.1pct_fpr": 0.9912072243346007,
+     "recall_at_1pct_fpr": 0.9976235741444867,
+     "ece_as_output": 0.0017016696725748338,
+     "ece_after_isotonic": 0.0016101845699409841
+    },
+    "maximum of calibrated probabilities, without boosted trees (diagnostic)": {
+     "roc_auc": 0.9984488781679999,
+     "recall_at_0.1pct_fpr": 0.9420152091254753,
+     "recall_at_1pct_fpr": 0.9866920152091255,
+     "ece_as_output": 0.10343206164623213,
+     "ece_after_isotonic": 0.0014710007969934243
+    },
+    "rank fusion, without Isolation Forest (diagnostic)": {
+     "roc_auc": 0.9996131138958166,
+     "recall_at_0.1pct_fpr": 0.9893060836501901,
+     "recall_at_1pct_fpr": 0.9950095057034221,
+     "ece_as_output": 0.27862140875644,
+     "ece_after_isotonic": 0.0011548047364009955
+    },
+    "CARTA stack, fitted on training out-of-fold scores (Table 7)": {
+     "roc_auc": 0.999744129631901,
+     "recall_at_0.1pct_fpr": 0.9916825095057035,
+     "recall_at_1pct_fpr": 0.9980988593155894,
+     "ece_as_output": 0.001094308511295278,
+     "ece_after_isotonic": 0.0017030874518576939
+    },
+    "prior pipeline, 0.6/0.4 fusion": {
+     "roc_auc": 0.9976274354815996,
+     "recall_at_0.1pct_fpr": 0.846958174904943,
+     "recall_at_1pct_fpr": 0.9515209125475285,
+     "ece_as_output": 0.3037686077568773,
+     "ece_after_isotonic": 0.0031674761818906998
+    },
+    "prior NLP branch": {
+     "roc_auc": 0.9983505276403597,
+     "recall_at_0.1pct_fpr": 0.938212927756654,
+     "recall_at_1pct_fpr": 0.9790874524714829,
+     "ece_as_output": 0.09915428886062463,
+     "ece_after_isotonic": 0.0036229335685175473
+    },
+    "prior ML branch": {
+     "roc_auc": 0.921101653674403,
+     "recall_at_0.1pct_fpr": 0.11929657794676807,
+     "recall_at_1pct_fpr": 0.34149239543726234,
+     "ece_as_output": 0.3813141348931925,
+     "ece_after_isotonic": 0.005499429548324761
+    },
+    "prior ML and NLP branches, logistic stacking (cross-fitted)": {
+     "roc_auc": 0.9986249097128528,
+     "recall_at_0.1pct_fpr": 0.9451045627376425,
+     "recall_at_1pct_fpr": 0.9809885931558935,
+     "ece_as_output": 0.002643768467686309,
+     "ece_after_isotonic": 0.0016950511203455202
+    }
+   }
+  },
+  {
+   "seed": 4,
+   "results": {
+    "character model alone": {
+     "roc_auc": 0.998533004211129,
+     "recall_at_0.1pct_fpr": 0.9500950570342205,
+     "recall_at_1pct_fpr": 0.9859790874524715,
+     "ece_as_output": 0.0447488318732609,
+     "ece_after_isotonic": 0.0022819319830364527
+    },
+    "structure-token model alone": {
+     "roc_auc": 0.9990388677651035,
+     "recall_at_0.1pct_fpr": 0.9828897338403042,
+     "recall_at_1pct_fpr": 0.9935836501901141,
+     "ece_as_output": 0.03491327065336688,
+     "ece_after_isotonic": 0.0015988348117081
+    },
+    "boosted trees alone": {
+     "roc_auc": 0.9984544998205614,
+     "recall_at_0.1pct_fpr": 0.49714828897338403,
+     "recall_at_1pct_fpr": 0.9942965779467681,
+     "ece_as_output": 0.0041570757187218595,
+     "ece_after_isotonic": 0.001786362359878228
+    },
+    "Isolation Forest alone": {
+     "roc_auc": 0.915693496145477,
+     "recall_at_0.1pct_fpr": 0.08650190114068441,
+     "recall_at_1pct_fpr": 0.1528041825095057,
+     "ece_as_output": 0.2914458823110171,
+     "ece_after_isotonic": 0.004865409207078808
+    },
+    "mean of calibrated probabilities (4 bases)": {
+     "roc_auc": 0.999567090164493,
+     "recall_at_0.1pct_fpr": 0.9921577946768061,
+     "recall_at_1pct_fpr": 0.998574144486692,
+     "ece_as_output": 0.05736064707703054,
+     "ece_after_isotonic": 0.0015260991661765148
+    },
+    "mean of calibrated probabilities (3 supervised bases)": {
+     "roc_auc": 0.999649796598389,
+     "recall_at_0.1pct_fpr": 0.9923954372623575,
+     "recall_at_1pct_fpr": 0.9990494296577946,
+     "ece_as_output": 0.00873149656576292,
+     "ece_after_isotonic": 0.001624119282730853
+    },
+    "mean of logits (4 bases)": {
+     "roc_auc": 0.9995696454611117,
+     "recall_at_0.1pct_fpr": 0.9921577946768061,
+     "recall_at_1pct_fpr": 0.998574144486692,
+     "ece_as_output": null,
+     "ece_after_isotonic": 0.0010521419693553212
+    },
+    "maximum of calibrated probabilities": {
+     "roc_auc": 0.9992467553411377,
+     "recall_at_0.1pct_fpr": 0.9370247148288974,
+     "recall_at_1pct_fpr": 0.998574144486692,
+     "ece_as_output": 0.10589688895732043,
+     "ece_after_isotonic": 0.0011385195501648039
+    },
+    "rank fusion (mean of empirical CDFs)": {
+     "roc_auc": 0.9969885829347069,
+     "recall_at_0.1pct_fpr": 0.8486216730038023,
+     "recall_at_1pct_fpr": 0.9187262357414449,
+     "ece_as_output": 0.2570410642992948,
+     "ece_after_isotonic": 0.0037974671115043007
+    },
+    "logistic stacking on calibrated logits (CARTA meta without context)": {
+     "roc_auc": 0.9995918481495111,
+     "recall_at_0.1pct_fpr": 0.9933460076045627,
+     "recall_at_1pct_fpr": 0.9988117870722434,
+     "ece_as_output": 0.0009272513828097009,
+     "ece_after_isotonic": 0.0015002355267057768
+    },
+    "logistic stacking on raw logits": {
+     "roc_auc": 0.9995433401020302,
+     "recall_at_0.1pct_fpr": 0.9935836501901141,
+     "recall_at_1pct_fpr": 0.9983365019011406,
+     "ece_as_output": 0.002338432298167691,
+     "ece_after_isotonic": 0.0016421422801720794
+    },
+    "boosted-tree stacking on raw scores": {
+     "roc_auc": 0.9991864219487487,
+     "recall_at_0.1pct_fpr": 0.9945342205323194,
+     "recall_at_1pct_fpr": 0.998574144486692,
+     "ece_as_output": 0.001283086640622518,
+     "ece_after_isotonic": 0.0009371774934000804
+    },
+    "maximum of calibrated probabilities, without boosted trees (diagnostic)": {
+     "roc_auc": 0.9985646189087407,
+     "recall_at_0.1pct_fpr": 0.966967680608365,
+     "recall_at_1pct_fpr": 0.9890684410646388,
+     "ece_as_output": 0.10336196657487982,
+     "ece_after_isotonic": 0.0013861327693909797
+    },
+    "rank fusion, without Isolation Forest (diagnostic)": {
+     "roc_auc": 0.9994173213904447,
+     "recall_at_0.1pct_fpr": 0.9907319391634981,
+     "recall_at_1pct_fpr": 0.9954847908745247,
+     "ece_as_output": 0.27830777272370477,
+     "ece_after_isotonic": 0.001027711395875942
+    },
+    "CARTA stack, fitted on training out-of-fold scores (Table 7)": {
+     "roc_auc": 0.9996086279306413,
+     "recall_at_0.1pct_fpr": 0.9945342205323194,
+     "recall_at_1pct_fpr": 0.9988117870722434,
+     "ece_as_output": 0.0015121737244319464,
+     "ece_after_isotonic": 0.0012071793548933214
+    },
+    "prior pipeline, 0.6/0.4 fusion": {
+     "roc_auc": 0.9979691354239065,
+     "recall_at_0.1pct_fpr": 0.8571768060836502,
+     "recall_at_1pct_fpr": 0.9505703422053232,
+     "ece_as_output": 0.30296641792974155,
+     "ece_after_isotonic": 0.0021012328948427626
+    },
+    "prior NLP branch": {
+     "roc_auc": 0.9985782613534668,
+     "recall_at_0.1pct_fpr": 0.940351711026616,
+     "recall_at_1pct_fpr": 0.9786121673003803,
+     "ece_as_output": 0.10062989854169004,
+     "ece_after_isotonic": 0.0022978623132026395
+    },
+    "prior ML branch": {
+     "roc_auc": 0.9200260583470752,
+     "recall_at_0.1pct_fpr": 0.08460076045627377,
+     "recall_at_1pct_fpr": 0.3296102661596958,
+     "ece_as_output": 0.3843385593651533,
+     "ece_after_isotonic": 0.006094614977043176
+    },
+    "prior ML and NLP branches, logistic stacking (cross-fitted)": {
+     "roc_auc": 0.9987275616564683,
+     "recall_at_0.1pct_fpr": 0.9546102661596958,
+     "recall_at_1pct_fpr": 0.9824144486692015,
+     "ece_as_output": 0.0033516898255598446,
+     "ece_after_isotonic": 0.002884374145925949
+    }
+   }
+  }
+ ]
+}

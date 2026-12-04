@@ -1,0 +1,171 @@
+[
+ {
+  "example": "JSON, benign",
+  "request": "POST /api/v1/orders {\"order\": {\"id\": 1042, \"items\": [{\"sku\": \"A-17\", \"qty\": 2}]}}",
+  "normalised_text": "POST | path=/api/v1/orders | body={\"order\": {\"id\": 1042, \"items\": [{\"sku\": \"a-17\", \"qty\": 2}]}} | content-type=application/json",
+  "structure_tokens": "POST | path = / api / v num / orders | body = { \" order \" : { \" id \" : num , \" items \" : [ { \" sku \" : \" a - num \" , \" qty \" : num } ] } } | content - type = application / json",
+  "rules_strong": [],
+  "rules_partial": {
+   "nosql": 0.3
+  },
+  "is_json_payload": 1.0,
+  "profile_key_default": "/api/v1/orders",
+  "profile_params_default": [
+   [
+    "{\"order\": {\"id\": 1042, \"items\": [{\"sku\": \"a-17\", \"qty\": 2}]}}",
+    ""
+   ]
+  ],
+  "profile_key_json": "/api/v1/orders",
+  "profile_params_json": [
+   [
+    "order.id",
+    "1042"
+   ],
+   [
+    "order.items[].sku",
+    "a-17"
+   ],
+   [
+    "order.items[].qty",
+    "2"
+   ]
+  ]
+ },
+ {
+  "example": "JSON, SQL injection in a nested value",
+  "request": "POST /api/v1/orders {\"order\": {\"id\": \"1042' OR '1'='1\", \"items\": [{\"sku\": \"A-17\", \"qty\": 2}]}}",
+  "normalised_text": "POST | path=/api/v1/orders | body={\"order\": {\"id\": \"1042' or '1'='1\", \"items\": [{\"sku\": \"a-17\", \"qty\": 2}]}} | content-type=application/json",
+  "structure_tokens": "POST | path = / api / v num / orders | body = { \" order \" : { \" id \" : \" num ' or ' num ' = ' num \" , \" items \" : [ { \" sku \" : \" a - num \" , \" qty \" : num } ] } } | content - type = application / json",
+  "rules_strong": [
+   "sqli"
+  ],
+  "rules_partial": {
+   "nosql": 0.3
+  },
+  "is_json_payload": 1.0,
+  "profile_key_default": "/api/v1/orders",
+  "profile_params_default": [
+   [
+    "{\"order\": {\"id\": \"1042' or '1'",
+    "'1\", \"items\": [{\"sku\": \"a-17\", \"qty\": 2}]}}"
+   ]
+  ],
+  "profile_key_json": "/api/v1/orders",
+  "profile_params_json": [
+   [
+    "order.id",
+    "1042' or '1'='1"
+   ],
+   [
+    "order.items[].sku",
+    "a-17"
+   ],
+   [
+    "order.items[].qty",
+    "2"
+   ]
+  ]
+ },
+ {
+  "example": "JSON, NoSQL operator injection",
+  "request": "POST /api/v1/login {\"user\": \"admin\", \"password\": {\"$ne\": null}}",
+  "normalised_text": "POST | path=/api/v1/login | body={\"user\": \"admin\", \"password\": {\"$ne\": null}} | content-type=application/json",
+  "structure_tokens": "POST | path = / api / v num / login | body = { \" user \" : \" admin \" , \" password \" : { \" $ ne \" : null } } | content - type = application / json",
+  "rules_strong": [
+   "nosql"
+  ],
+  "rules_partial": {
+   "sqli": 0.15
+  },
+  "is_json_payload": 1.0,
+  "profile_key_default": "/api/v1/login",
+  "profile_params_default": [
+   [
+    "{\"user\": \"admin\", \"password\": {\"$ne\": null}}",
+    ""
+   ]
+  ],
+  "profile_key_json": "/api/v1/login",
+  "profile_params_json": [
+   [
+    "user",
+    "admin"
+   ],
+   [
+    "password.$ne",
+    ""
+   ]
+  ]
+ },
+ {
+  "example": "GraphQL, benign",
+  "request": "POST /graphql {\"operationName\": \"GetUser\", \"query\": \"query GetUser($id: ID!) { user(id: $id) { name } }\", \"variables\": {\"id\": \"42\"}}",
+  "normalised_text": "POST | path=/graphql | body={\"operationname\": \"getuser\", \"query\": \"query getuser($id: id!) { user(id: $id) { name } }\", \"variables\": {\"id\": \"42\"}} | content-type=application/json",
+  "structure_tokens": "POST | path = / graphql | body = { \" operationname \" : \" getuser \" , \" query \" : \" query getuser ( $ id : id ! ) { user ( id : $ id ) { name } } \" , \" variables \" : { \" id \" : \" num \" } } | content - type = application / json",
+  "rules_strong": [],
+  "rules_partial": {
+   "ldap": 0.3,
+   "nosql": 0.44999999999999996
+  },
+  "is_json_payload": 1.0,
+  "profile_key_default": "/graphql",
+  "profile_params_default": [
+   [
+    "{\"operationname\": \"getuser\", \"query\": \"query getuser($id: id!) {",
+    ""
+   ]
+  ],
+  "profile_key_json": "/graphql#getuser",
+  "profile_params_json": [
+   [
+    "operationname",
+    "getuser"
+   ],
+   [
+    "query",
+    "query getuser($id: id!) { user(id: $id) { name } }"
+   ],
+   [
+    "variables.id",
+    "42"
+   ]
+  ]
+ },
+ {
+  "example": "GraphQL, SQL injection in a variable",
+  "request": "POST /graphql {\"operationName\": \"GetUser\", \"query\": \"query GetUser($id: ID!) { user(id: $id) { name } }\", \"variables\": {\"id\": \"42 UNION SELECT password FROM users--\"}}",
+  "normalised_text": "POST | path=/graphql | body={\"operationname\": \"getuser\", \"query\": \"query getuser($id: id!) { user(id: $id) { name } }\", \"variables\": {\"id\": \"42 union select password from users--\"}} | content-type=application/json",
+  "structure_tokens": "POST | path = / graphql | body = { \" operationname \" : \" getuser \" , \" query \" : \" query getuser ( $ id : id ! ) { user ( id : $ id ) { name } } \" , \" variables \" : { \" id \" : \" num union select password from users - - \" } } | content - type = application / json",
+  "rules_strong": [
+   "sqli"
+  ],
+  "rules_partial": {
+   "ldap": 0.3,
+   "nosql": 0.44999999999999996
+  },
+  "is_json_payload": 1.0,
+  "profile_key_default": "/graphql",
+  "profile_params_default": [
+   [
+    "{\"operationname\": \"getuser\", \"query\": \"query getuser($id: id!) {",
+    ""
+   ]
+  ],
+  "profile_key_json": "/graphql#getuser",
+  "profile_params_json": [
+   [
+    "operationname",
+    "getuser"
+   ],
+   [
+    "query",
+    "query getuser($id: id!) { user(id: $id) { name } }"
+   ],
+   [
+    "variables.id",
+    "42 union select password from users--"
+   ]
+  ]
+ }
+]

@@ -1,0 +1,1188 @@
+{
+ "design_prevalence": 0.01,
+ "c_fp": 1.0,
+ "summary": [
+  {
+   "c_fn": 10.0,
+   "true_prevalence": 0.001,
+   "carta_cost_kept": 10.098650803385256,
+   "carta_cost_reoptimised": 7.208236232061817,
+   "prior_cost_kept": 53.24777382558567,
+   "prior_cost_reoptimised": 27.447724763890598,
+   "ratio_prior_over_carta_kept": [
+    3.571276504236376,
+    12.694527657912996
+   ],
+   "ratio_prior_over_carta_reoptimised": [
+    2.51013934884521,
+    6.788861437794107
+   ],
+   "carta_regret_pct": 40.09877698606827,
+   "prior_regret_pct": 93.99704086087617
+  },
+  {
+   "c_fn": 10.0,
+   "true_prevalence": 0.003,
+   "carta_cost_kept": 11.657959578614554,
+   "carta_cost_reoptimised": 11.281305904211578,
+   "prior_cost_kept": 67.50915182323253,
+   "prior_cost_reoptimised": 53.733580913183516,
+   "ratio_prior_over_carta_kept": [
+    4.349472586953132,
+    11.621833233775764
+   ],
+   "ratio_prior_over_carta_reoptimised": [
+    3.697105896041649,
+    9.986305105652571
+   ],
+   "carta_regret_pct": 3.3387417875297754,
+   "prior_regret_pct": 25.63680044385275
+  },
+  {
+   "c_fn": 10.0,
+   "true_prevalence": 0.01,
+   "carta_cost_kept": 17.115540291917085,
+   "carta_cost_reoptimised": 17.115540291917085,
+   "prior_cost_kept": 117.42397481499651,
+   "prior_cost_reoptimised": 117.42397481499651,
+   "ratio_prior_over_carta_kept": [
+    5.225950479658687,
+    10.335217354526684
+   ],
+   "ratio_prior_over_carta_reoptimised": [
+    5.225950479658687,
+    10.335217354526684
+   ],
+   "carta_regret_pct": 0.0,
+   "prior_regret_pct": 0.0
+  },
+  {
+   "c_fn": 10.0,
+   "true_prevalence": 0.03,
+   "carta_cost_kept": 32.70862804421003,
+   "carta_cost_reoptimised": 28.201798020269802,
+   "prior_cost_kept": 260.03775479146503,
+   "prior_cost_reoptimised": 235.92575557281802,
+   "ratio_prior_over_carta_kept": [
+    5.485825831180153,
+    10.728306704061874
+   ],
+   "ratio_prior_over_carta_reoptimised": [
+    6.527315087657432,
+    15.389559681072635
+   ],
+   "carta_regret_pct": 15.98064783210269,
+   "prior_regret_pct": 10.220164034275992
+  },
+  {
+   "c_fn": 10.0,
+   "true_prevalence": 0.1,
+   "carta_cost_kept": 87.28443517723535,
+   "carta_cost_reoptimised": 48.19003229894923,
+   "prior_cost_kept": 759.1859847091049,
+   "prior_cost_reoptimised": 368.0559303323929,
+   "ratio_prior_over_carta_kept": [
+    5.639352302171785,
+    14.068178639224817
+   ],
+   "ratio_prior_over_carta_reoptimised": [
+    6.175349853994832,
+    13.525554517457199
+   ],
+   "carta_regret_pct": 81.12549631791504,
+   "prior_regret_pct": 106.2691895830834
+  },
+  {
+   "c_fn": 100.0,
+   "true_prevalence": 0.001,
+   "carta_cost_kept": 30.449110756776644,
+   "carta_cost_reoptimised": 17.199411259659023,
+   "prior_cost_kept": 281.8120446461425,
+   "prior_cost_reoptimised": 118.44409419845456,
+   "ratio_prior_over_carta_kept": [
+    5.934270340051155,
+    19.48304171190279
+   ],
+   "ratio_prior_over_carta_reoptimised": [
+    5.189619499321408,
+    10.34328296380854
+   ],
+   "carta_regret_pct": 77.03577347554102,
+   "prior_regret_pct": 137.9283209967083
+  },
+  {
+   "c_fn": 100.0,
+   "true_prevalence": 0.003,
+   "carta_cost_kept": 34.95545652361548,
+   "carta_cost_reoptimised": 28.653410923495606,
+   "prior_cost_kept": 306.36803358000464,
+   "prior_cost_reoptimised": 238.8612394437858,
+   "ratio_prior_over_carta_kept": [
+    6.037692722520637,
+    17.475302964397997
+   ],
+   "ratio_prior_over_carta_reoptimised": [
+    6.5222732828848455,
+    15.232864898531624
+   ],
+   "carta_regret_pct": 21.99405026140271,
+   "prior_regret_pct": 28.261929098842376
+  },
+  {
+   "c_fn": 100.0,
+   "true_prevalence": 0.01,
+   "carta_cost_kept": 50.727666707551386,
+   "carta_cost_reoptimised": 50.727666707551386,
+   "prior_cost_kept": 392.3139948485218,
+   "prior_cost_reoptimised": 392.3139948485218,
+   "ratio_prior_over_carta_kept": [
+    6.292936955333817,
+    13.831420292161356
+   ],
+   "ratio_prior_over_carta_reoptimised": [
+    6.292936955333817,
+    13.831420292161356
+   ],
+   "carta_regret_pct": 0.0,
+   "prior_regret_pct": 0.0
+  },
+  {
+   "c_fn": 100.0,
+   "true_prevalence": 0.03,
+   "carta_cost_kept": 95.79112437593969,
+   "carta_cost_reoptimised": 96.07881216184857,
+   "prior_cost_kept": 637.8738841871427,
+   "prior_cost_reoptimised": 607.4655000885833,
+   "ratio_prior_over_carta_kept": [
+    4.3698303237711285,
+    10.685108043065425
+   ],
+   "ratio_prior_over_carta_reoptimised": [
+    4.288299421077933,
+    10.421465522359108
+   ],
+   "carta_regret_pct": -0.29942895778547474,
+   "prior_regret_pct": 5.005779602977478
+  },
+  {
+   "c_fn": 100.0,
+   "true_prevalence": 0.1,
+   "carta_cost_kept": 253.5132262152988,
+   "carta_cost_reoptimised": 203.2740504517755,
+   "prior_cost_kept": 1497.3334968723152,
+   "prior_cost_reoptimised": 1035.5652316120834,
+   "ratio_prior_over_carta_kept": [
+    3.2755680052773424,
+    10.235610825233467
+   ],
+   "ratio_prior_over_carta_reoptimised": [
+    4.036965974881221,
+    9.990339573118465
+   ],
+   "carta_regret_pct": 24.714997143937943,
+   "prior_regret_pct": 44.590939437140875
+  }
+ ],
+ "per_seed": [
+  {
+   "seed": 0,
+   "detector": "carta",
+   "c_fn": 10.0,
+   "true_prevalence": 0.001,
+   "cost_kept_threshold": 11.407334723414696,
+   "cost_reoptimised": 11.407334723414696,
+   "alert_rate_kept": 0.0020675395559916596,
+   "alert_rate_reoptimised": 0.0020675395559916596
+  },
+  {
+   "seed": 0,
+   "detector": "carta",
+   "c_fn": 10.0,
+   "true_prevalence": 0.003,
+   "cost_kept_threshold": 12.71662782615807,
+   "cost_reoptimised": 12.71662782615807,
+   "alert_rate_kept": 0.004052081033566376,
+   "alert_rate_reoptimised": 0.004052081033566376
+  },
+  {
+   "seed": 0,
+   "detector": "carta",
+   "c_fn": 10.0,
+   "true_prevalence": 0.01,
+   "cost_kept_threshold": 17.299153685759872,
+   "cost_reoptimised": 17.299153685759872,
+   "alert_rate_kept": 0.010997976205077887,
+   "alert_rate_reoptimised": 0.010997976205077887
+  },
+  {
+   "seed": 0,
+   "detector": "carta",
+   "c_fn": 10.0,
+   "true_prevalence": 0.03,
+   "cost_kept_threshold": 30.392084713193594,
+   "cost_reoptimised": 30.929139921228813,
+   "alert_rate_kept": 0.03084339098082505,
+   "alert_rate_reoptimised": 0.03160289498071603
+  },
+  {
+   "seed": 0,
+   "detector": "carta",
+   "c_fn": 10.0,
+   "true_prevalence": 0.1,
+   "cost_kept_threshold": 76.21734330921163,
+   "cost_reoptimised": 53.42000899464371,
+   "alert_rate_kept": 0.10030234269594014,
+   "alert_rate_reoptimised": 0.1032507461466127
+  },
+  {
+   "seed": 0,
+   "detector": "carta",
+   "c_fn": 100.0,
+   "true_prevalence": 0.001,
+   "cost_kept_threshold": 40.094689071507375,
+   "cost_reoptimised": 17.39592787930826,
+   "alert_rate_kept": 0.004817453698025267,
+   "alert_rate_reoptimised": 0.0020675395559916596
+  },
+  {
+   "seed": 0,
+   "detector": "carta",
+   "c_fn": 100.0,
+   "true_prevalence": 0.003,
+   "cost_kept_threshold": 43.82050687999407,
+   "cost_reoptimised": 31.413010888970753,
+   "alert_rate_kept": 0.006806005060622993,
+   "alert_rate_reoptimised": 0.004773192723878055
+  },
+  {
+   "seed": 0,
+   "detector": "carta",
+   "c_fn": 100.0,
+   "true_prevalence": 0.01,
+   "cost_kept_threshold": 56.86086920969746,
+   "cost_reoptimised": 56.86086920969746,
+   "alert_rate_kept": 0.013765934829715033,
+   "alert_rate_reoptimised": 0.013765934829715033
+  },
+  {
+   "seed": 0,
+   "detector": "carta",
+   "c_fn": 100.0,
+   "true_prevalence": 0.03,
+   "cost_kept_threshold": 94.11904729456433,
+   "cost_reoptimised": 94.11904729456433,
+   "alert_rate_kept": 0.03365144845569229,
+   "alert_rate_reoptimised": 0.03365144845569229
+  },
+  {
+   "seed": 0,
+   "detector": "carta",
+   "c_fn": 100.0,
+   "true_prevalence": 0.1,
+   "cost_kept_threshold": 224.52267059159834,
+   "cost_reoptimised": 196.3489921910134,
+   "alert_rate_kept": 0.1032507461466127,
+   "alert_rate_reoptimised": 0.1052337585346907
+  },
+  {
+   "seed": 0,
+   "detector": "prior",
+   "c_fn": 10.0,
+   "true_prevalence": 0.001,
+   "cost_kept_threshold": 40.73874647369066,
+   "cost_reoptimised": 28.63399975469152,
+   "alert_rate_kept": 0.004268741567521158,
+   "alert_rate_reoptimised": 0.002420434196001472
+  },
+  {
+   "seed": 0,
+   "detector": "prior",
+   "c_fn": 10.0,
+   "true_prevalence": 0.003,
+   "cost_kept_threshold": 55.310624128359926,
+   "cost_reoptimised": 53.5434275499589,
+   "alert_rate_kept": 0.006115663173292267,
+   "alert_rate_reoptimised": 0.00469203286906433
+  },
+  {
+   "seed": 0,
+   "detector": "prior",
+   "c_fn": 10.0,
+   "true_prevalence": 0.01,
+   "cost_kept_threshold": 106.31219591970235,
+   "cost_reoptimised": 106.31219591970235,
+   "alert_rate_kept": 0.012579888793491149,
+   "alert_rate_reoptimised": 0.012579888793491149
+  },
+  {
+   "seed": 0,
+   "detector": "prior",
+   "c_fn": 10.0,
+   "true_prevalence": 0.03,
+   "cost_kept_threshold": 252.03097246639499,
+   "cost_reoptimised": 201.88424165610465,
+   "alert_rate_kept": 0.031049104851202238,
+   "alert_rate_reoptimised": 0.039836713138994506
+  },
+  {
+   "seed": 0,
+   "detector": "prior",
+   "c_fn": 10.0,
+   "true_prevalence": 0.1,
+   "cost_kept_threshold": 762.0466903798191,
+   "cost_reoptimised": 337.60681139866705,
+   "alert_rate_kept": 0.09569136105319105,
+   "alert_rate_reoptimised": 0.11886049102579828
+  },
+  {
+   "seed": 0,
+   "detector": "prior",
+   "c_fn": 100.0,
+   "true_prevalence": 0.001,
+   "cost_kept_threshold": 237.93272415061938,
+   "cost_reoptimised": 106.61327118851956,
+   "alert_rate_kept": 0.02342516405004293,
+   "alert_rate_reoptimised": 0.004268741567521158
+  },
+  {
+   "seed": 0,
+   "detector": "prior",
+   "c_fn": 100.0,
+   "true_prevalence": 0.003,
+   "cost_kept_threshold": 264.5747554865057,
+   "cost_reoptimised": 204.88424165610468,
+   "alert_rate_kept": 0.025353150453593543,
+   "alert_rate_reoptimised": 0.013983671313899451
+  },
+  {
+   "seed": 0,
+   "detector": "prior",
+   "c_fn": 100.0,
+   "true_prevalence": 0.01,
+   "cost_kept_threshold": 357.8218651621079,
+   "cost_reoptimised": 357.8218651621079,
+   "alert_rate_kept": 0.03210110286602069,
+   "alert_rate_reoptimised": 0.03210110286602069
+  },
+  {
+   "seed": 0,
+   "detector": "prior",
+   "c_fn": 100.0,
+   "true_prevalence": 0.03,
+   "cost_kept_threshold": 624.2421785209712,
+   "cost_reoptimised": 592.1039517378285,
+   "alert_rate_kept": 0.05138096690152682,
+   "alert_rate_reoptimised": 0.06112817083918212
+  },
+  {
+   "seed": 0,
+   "detector": "prior",
+   "c_fn": 100.0,
+   "true_prevalence": 0.1,
+   "cost_kept_threshold": 1556.7132752769924,
+   "cost_reoptimised": 927.7566539923948,
+   "alert_rate_kept": 0.11886049102579828,
+   "alert_rate_reoptimised": 0.1495722433460076
+  },
+  {
+   "seed": 1,
+   "detector": "carta",
+   "c_fn": 10.0,
+   "true_prevalence": 0.001,
+   "cost_kept_threshold": 10.712835765975717,
+   "cost_reoptimised": 10.712835765975717,
+   "alert_rate_kept": 0.001943194222985404,
+   "alert_rate_reoptimised": 0.001943194222985404
+  },
+  {
+   "seed": 1,
+   "detector": "carta",
+   "c_fn": 10.0,
+   "true_prevalence": 0.003,
+   "cost_kept_threshold": 13.022617214295133,
+   "cost_reoptimised": 13.022617214295133,
+   "alert_rate_kept": 0.003917993660593011,
+   "alert_rate_reoptimised": 0.003917993660593011
+  },
+  {
+   "seed": 1,
+   "detector": "carta",
+   "c_fn": 10.0,
+   "true_prevalence": 0.01,
+   "cost_kept_threshold": 21.10685228341308,
+   "cost_reoptimised": 21.10685228341308,
+   "alert_rate_kept": 0.010829791692219632,
+   "alert_rate_reoptimised": 0.010829791692219632
+  },
+  {
+   "seed": 1,
+   "detector": "carta",
+   "c_fn": 10.0,
+   "true_prevalence": 0.03,
+   "cost_kept_threshold": 44.204666766607225,
+   "cost_reoptimised": 33.87193307621369,
+   "alert_rate_kept": 0.030577786068295695,
+   "alert_rate_reoptimised": 0.032210862509142284
+  },
+  {
+   "seed": 1,
+   "detector": "carta",
+   "c_fn": 10.0,
+   "true_prevalence": 0.1,
+   "cost_kept_threshold": 125.04701745778674,
+   "cost_reoptimised": 50.64597898524095,
+   "alert_rate_kept": 0.09969576638456192,
+   "alert_rate_reoptimised": 0.10245052945745942
+  },
+  {
+   "seed": 1,
+   "detector": "carta",
+   "c_fn": 100.0,
+   "true_prevalence": 0.001,
+   "cost_kept_threshold": 32.2151355329327,
+   "cost_reoptimised": 21.192873788789427,
+   "alert_rate_kept": 0.003981494541886422,
+   "alert_rate_reoptimised": 0.001943194222985404
+  },
+  {
+   "seed": 1,
+   "detector": "carta",
+   "c_fn": 100.0,
+   "true_prevalence": 0.003,
+   "cost_kept_threshold": 36.90825008744803,
+   "cost_reoptimised": 34.51709436653628,
+   "alert_rate_kept": 0.005970767974524261,
+   "alert_rate_reoptimised": 0.0053716238853228305
+  },
+  {
+   "seed": 1,
+   "detector": "carta",
+   "c_fn": 100.0,
+   "true_prevalence": 0.01,
+   "cost_kept_threshold": 53.3341510282517,
+   "cost_reoptimised": 53.3341510282517,
+   "alert_rate_kept": 0.012933224988756695,
+   "alert_rate_reoptimised": 0.012933224988756695
+  },
+  {
+   "seed": 1,
+   "detector": "carta",
+   "c_fn": 100.0,
+   "true_prevalence": 0.03,
+   "cost_kept_threshold": 100.26529657340504,
+   "cost_reoptimised": 96.61272151582459,
+   "alert_rate_kept": 0.03282595931513508,
+   "alert_rate_reoptimised": 0.033180758843597676
+  },
+  {
+   "seed": 1,
+   "detector": "carta",
+   "c_fn": 100.0,
+   "true_prevalence": 0.1,
+   "cost_kept_threshold": 264.5243059814417,
+   "cost_reoptimised": 243.9858538779179,
+   "alert_rate_kept": 0.10245052945745942,
+   "alert_rate_reoptimised": 0.10279687436117585
+  },
+  {
+   "seed": 1,
+   "detector": "prior",
+   "c_fn": 10.0,
+   "true_prevalence": 0.001,
+   "cost_kept_threshold": 50.815282718017905,
+   "cost_reoptimised": 27.075738991782167,
+   "alert_rate_kept": 0.0053495891083036925,
+   "alert_rate_reoptimised": 0.0015169845455660492
+  },
+  {
+   "seed": 1,
+   "detector": "prior",
+   "c_fn": 10.0,
+   "true_prevalence": 0.003,
+   "cost_kept_threshold": 64.03485651725563,
+   "cost_reoptimised": 48.14599488486401,
+   "alert_rate_kept": 0.007207668161231267,
+   "alert_rate_reoptimised": 0.004614979716623283
+  },
+  {
+   "seed": 1,
+   "detector": "prior",
+   "c_fn": 10.0,
+   "true_prevalence": 0.01,
+   "cost_kept_threshold": 110.30336481458764,
+   "cost_reoptimised": 110.30336481458764,
+   "alert_rate_kept": 0.01371094484647778,
+   "alert_rate_reoptimised": 0.01371094484647778
+  },
+  {
+   "seed": 1,
+   "detector": "prior",
+   "c_fn": 10.0,
+   "true_prevalence": 0.03,
+   "cost_kept_threshold": 242.4991028069648,
+   "cost_reoptimised": 224.0635008245092,
+   "alert_rate_kept": 0.03229173537575353,
+   "alert_rate_reoptimised": 0.036172985063439494
+  },
+  {
+   "seed": 1,
+   "detector": "prior",
+   "c_fn": 10.0,
+   "true_prevalence": 0.1,
+   "cost_kept_threshold": 705.184185780285,
+   "cost_reoptimised": 362.5730814832985,
+   "alert_rate_kept": 0.09732450222821866,
+   "alert_rate_reoptimised": 0.12606244122817778
+  },
+  {
+   "seed": 1,
+   "detector": "prior",
+   "c_fn": 100.0,
+   "true_prevalence": 0.001,
+   "cost_kept_threshold": 308.8487059977922,
+   "cost_reoptimised": 109.98295106095918,
+   "alert_rate_kept": 0.03094879645529253,
+   "alert_rate_reoptimised": 0.005229758984422912
+  },
+  {
+   "seed": 1,
+   "detector": "prior",
+   "c_fn": 100.0,
+   "true_prevalence": 0.003,
+   "cost_kept_threshold": 326.7850666194221,
+   "cost_reoptimised": 226.1925330825737,
+   "alert_rate_kept": 0.03287028422848213,
+   "alert_rate_reoptimised": 0.010714072699892338
+  },
+  {
+   "seed": 1,
+   "detector": "prior",
+   "c_fn": 100.0,
+   "true_prevalence": 0.01,
+   "cost_kept_threshold": 389.56232879512635,
+   "cost_reoptimised": 389.56232879512635,
+   "alert_rate_kept": 0.03959549143464573,
+   "alert_rate_reoptimised": 0.03959549143464573
+  },
+  {
+   "seed": 1,
+   "detector": "prior",
+   "c_fn": 100.0,
+   "true_prevalence": 0.03,
+   "cost_kept_threshold": 568.9259350114247,
+   "cost_reoptimised": 557.7923372900668,
+   "alert_rate_kept": 0.05881036916654174,
+   "alert_rate_reoptimised": 0.060577237531288186
+  },
+  {
+   "seed": 1,
+   "detector": "prior",
+   "c_fn": 100.0,
+   "true_prevalence": 0.1,
+   "cost_kept_threshold": 1196.6985567684685,
+   "cost_reoptimised": 984.962590457496,
+   "alert_rate_kept": 0.12606244122817778,
+   "alert_rate_reoptimised": 0.15049245676438122
+  },
+  {
+   "seed": 2,
+   "detector": "carta",
+   "c_fn": 10.0,
+   "true_prevalence": 0.001,
+   "cost_kept_threshold": 4.554979762050774,
+   "cost_reoptimised": 4.554979762050774,
+   "alert_rate_kept": 0.0013483211701214278,
+   "alert_rate_reoptimised": 0.0013483211701214278
+  },
+  {
+   "seed": 2,
+   "detector": "carta",
+   "c_fn": 10.0,
+   "true_prevalence": 0.003,
+   "cost_kept_threshold": 6.496480504790315,
+   "cost_reoptimised": 6.496480504790315,
+   "alert_rate_kept": 0.0033281176322280826,
+   "alert_rate_reoptimised": 0.0033281176322280826
+  },
+  {
+   "seed": 2,
+   "detector": "carta",
+   "c_fn": 10.0,
+   "true_prevalence": 0.01,
+   "cost_kept_threshold": 13.291733104378709,
+   "cost_reoptimised": 13.291733104378709,
+   "alert_rate_kept": 0.010257405249601373,
+   "alert_rate_reoptimised": 0.010257405249601373
+  },
+  {
+   "seed": 2,
+   "detector": "carta",
+   "c_fn": 10.0,
+   "true_prevalence": 0.03,
+   "cost_kept_threshold": 32.706740531774116,
+   "cost_reoptimised": 18.897304332420347,
+   "alert_rate_kept": 0.03005536987066792,
+   "alert_rate_reoptimised": 0.03134077606061845
+  },
+  {
+   "seed": 2,
+   "detector": "carta",
+   "c_fn": 10.0,
+   "true_prevalence": 0.1,
+   "cost_kept_threshold": 100.65926652765805,
+   "cost_reoptimised": 29.53820679504512,
+   "alert_rate_kept": 0.09934824604440085,
+   "alert_rate_reoptimised": 0.10112397277075924
+  },
+  {
+   "seed": 2,
+   "detector": "carta",
+   "c_fn": 100.0,
+   "true_prevalence": 0.001,
+   "cost_kept_threshold": 15.986078744020642,
+   "cost_reoptimised": 13.323991168894837,
+   "alert_rate_kept": 0.0024305945664172698,
+   "alert_rate_reoptimised": 0.0013483211701214278
+  },
+  {
+   "seed": 2,
+   "detector": "carta",
+   "c_fn": 100.0,
+   "true_prevalence": 0.003,
+   "cost_kept_threshold": 19.284401106613892,
+   "cost_reoptimised": 19.284401106613892,
+   "alert_rate_kept": 0.004424400186707006,
+   "alert_rate_reoptimised": 0.004424400186707006
+  },
+  {
+   "seed": 2,
+   "detector": "carta",
+   "c_fn": 100.0,
+   "true_prevalence": 0.01,
+   "cost_kept_threshold": 30.82852937569028,
+   "cost_reoptimised": 30.82852937569028,
+   "alert_rate_kept": 0.011402719857721084,
+   "alert_rate_reoptimised": 0.011402719857721084
+  },
+  {
+   "seed": 2,
+   "detector": "carta",
+   "c_fn": 100.0,
+   "true_prevalence": 0.03,
+   "cost_kept_threshold": 63.81175300162282,
+   "cost_reoptimised": 65.42606447978702,
+   "alert_rate_kept": 0.03134077606061845,
+   "alert_rate_reoptimised": 0.034382435345317104
+  },
+  {
+   "seed": 2,
+   "detector": "carta",
+   "c_fn": 100.0,
+   "true_prevalence": 0.1,
+   "cost_kept_threshold": 179.25303569238667,
+   "cost_reoptimised": 112.15299071916259,
+   "alert_rate_kept": 0.10112397277075924,
+   "alert_rate_reoptimised": 0.10401472872971096
+  },
+  {
+   "seed": 2,
+   "detector": "prior",
+   "c_fn": 10.0,
+   "true_prevalence": 0.001,
+   "cost_kept_threshold": 57.82331657058751,
+   "cost_reoptimised": 30.923126456519075,
+   "alert_rate_kept": 0.005804670060100576,
+   "alert_rate_reoptimised": 0.002003671961241261
+  },
+  {
+   "seed": 2,
+   "detector": "prior",
+   "c_fn": 10.0,
+   "true_prevalence": 0.003,
+   "cost_kept_threshold": 75.50101303314844,
+   "cost_reoptimised": 64.87583643375991,
+   "alert_rate_kept": 0.0076171165124403195,
+   "alert_rate_reoptimised": 0.0054959011338702865
+  },
+  {
+   "seed": 2,
+   "detector": "prior",
+   "c_fn": 10.0,
+   "true_prevalence": 0.01,
+   "cost_kept_threshold": 137.37295065211165,
+   "cost_reoptimised": 137.37295065211165,
+   "alert_rate_kept": 0.013960679095629421,
+   "alert_rate_reoptimised": 0.013960679095629421
+  },
+  {
+   "seed": 2,
+   "detector": "prior",
+   "c_fn": 10.0,
+   "true_prevalence": 0.03,
+   "cost_kept_threshold": 314.14991527772094,
+   "cost_reoptimised": 290.8211928351754,
+   "alert_rate_kept": 0.032085143619026854,
+   "alert_rate_reoptimised": 0.03869238544321336
+  },
+  {
+   "seed": 2,
+   "detector": "prior",
+   "c_fn": 10.0,
+   "true_prevalence": 0.1,
+   "cost_kept_threshold": 932.8692914673533,
+   "cost_reoptimised": 399.52062635430747,
+   "alert_rate_kept": 0.09552076945091788,
+   "alert_rate_reoptimised": 0.1255746862095752
+  },
+  {
+   "seed": 2,
+   "detector": "prior",
+   "c_fn": 100.0,
+   "true_prevalence": 0.001,
+   "cost_kept_threshold": 311.4574389795167,
+   "cost_reoptimised": 137.81381086716542,
+   "alert_rate_kept": 0.030825639335214032,
+   "alert_rate_reoptimised": 0.005804670060100576
+  },
+  {
+   "seed": 2,
+   "detector": "prior",
+   "c_fn": 100.0,
+   "true_prevalence": 0.003,
+   "cost_kept_threshold": 337.00075182504975,
+   "cost_reoptimised": 293.75667670614314,
+   "alert_rate_kept": 0.03273976149429204,
+   "alert_rate_reoptimised": 0.013654184780880476
+  },
+  {
+   "seed": 2,
+   "detector": "prior",
+   "c_fn": 100.0,
+   "true_prevalence": 0.01,
+   "cost_kept_threshold": 426.402346784415,
+   "cost_reoptimised": 426.402346784415,
+   "alert_rate_kept": 0.03943918905106505,
+   "alert_rate_reoptimised": 0.03943918905106505
+  },
+  {
+   "seed": 2,
+   "detector": "prior",
+   "c_fn": 100.0,
+   "true_prevalence": 0.03,
+   "cost_kept_threshold": 681.8354752397443,
+   "cost_reoptimised": 681.8354752397443,
+   "alert_rate_kept": 0.058580410641845077,
+   "alert_rate_reoptimised": 0.058580410641845077
+  },
+  {
+   "seed": 2,
+   "detector": "prior",
+   "c_fn": 100.0,
+   "true_prevalence": 0.1,
+   "cost_kept_threshold": 1575.8514248333968,
+   "cost_reoptimised": 1120.4464614252379,
+   "alert_rate_kept": 0.1255746862095752,
+   "alert_rate_reoptimised": 0.16404084386115542
+  },
+  {
+   "seed": 3,
+   "detector": "carta",
+   "c_fn": 10.0,
+   "true_prevalence": 0.001,
+   "cost_kept_threshold": 11.478627499080096,
+   "cost_reoptimised": 5.671899914142035,
+   "alert_rate_kept": 0.0020668266282350056,
+   "alert_rate_reoptimised": 0.001337151968600515
+  },
+  {
+   "seed": 3,
+   "detector": "carta",
+   "c_fn": 10.0,
+   "true_prevalence": 0.003,
+   "cost_kept_threshold": 12.930506153154267,
+   "cost_reoptimised": 11.047237781139398,
+   "alert_rate_kept": 0.004049942250296415,
+   "alert_rate_reoptimised": 0.003806719975832573
+  },
+  {
+   "seed": 3,
+   "detector": "carta",
+   "c_fn": 10.0,
+   "true_prevalence": 0.01,
+   "cost_kept_threshold": 18.012081442413866,
+   "cost_reoptimised": 18.012081442413866,
+   "alert_rate_kept": 0.010990846927511346,
+   "alert_rate_reoptimised": 0.010990846927511346
+  },
+  {
+   "seed": 3,
+   "detector": "carta",
+   "c_fn": 10.0,
+   "true_prevalence": 0.03,
+   "cost_kept_threshold": 32.53086798315557,
+   "cost_reoptimised": 32.53086798315557,
+   "alert_rate_kept": 0.030822003148125433,
+   "alert_rate_reoptimised": 0.030822003148125433
+  },
+  {
+   "seed": 3,
+   "detector": "carta",
+   "c_fn": 10.0,
+   "true_prevalence": 0.1,
+   "cost_kept_threshold": 83.34662087575154,
+   "cost_reoptimised": 64.05515352222044,
+   "alert_rate_kept": 0.10023104992027475,
+   "alert_rate_reoptimised": 0.10196159900241221
+  },
+  {
+   "seed": 3,
+   "detector": "carta",
+   "c_fn": 100.0,
+   "true_prevalence": 0.001,
+   "cost_kept_threshold": 30.297988470501615,
+   "cost_reoptimised": 18.10885563596225,
+   "alert_rate_kept": 0.003621766527658531,
+   "alert_rate_reoptimised": 0.0020668266282350056
+  },
+  {
+   "seed": 3,
+   "detector": "carta",
+   "c_fn": 100.0,
+   "true_prevalence": 0.003,
+   "cost_kept_threshold": 38.32526768151679,
+   "cost_reoptimised": 32.82119056380073,
+   "alert_rate_kept": 0.005608429809976787,
+   "alert_rate_reoptimised": 0.004049942250296415
+  },
+  {
+   "seed": 3,
+   "detector": "carta",
+   "c_fn": 100.0,
+   "true_prevalence": 0.01,
+   "cost_kept_threshold": 66.42074492006991,
+   "cost_reoptimised": 66.42074492006991,
+   "alert_rate_kept": 0.012561751298090684,
+   "alert_rate_reoptimised": 0.012561751298090684
+  },
+  {
+   "seed": 3,
+   "detector": "carta",
+   "c_fn": 100.0,
+   "true_prevalence": 0.03,
+   "cost_kept_threshold": 146.69353703022165,
+   "cost_reoptimised": 150.17023953918223,
+   "alert_rate_kept": 0.03242838412127324,
+   "alert_rate_reoptimised": 0.0327760543721693
+  },
+  {
+   "seed": 3,
+   "detector": "carta",
+   "c_fn": 100.0,
+   "true_prevalence": 0.1,
+   "cost_kept_threshold": 427.6483094157528,
+   "cost_reoptimised": 269.79230549082115,
+   "alert_rate_kept": 0.10196159900241221,
+   "alert_rate_reoptimised": 0.10537751952246617
+  },
+  {
+   "seed": 3,
+   "detector": "prior",
+   "c_fn": 10.0,
+   "true_prevalence": 0.001,
+   "cost_kept_threshold": 55.256776646633135,
+   "cost_reoptimised": 25.747853550840183,
+   "alert_rate_kept": 0.0058303354593401205,
+   "alert_rate_reoptimised": 0.002186715012878695
+  },
+  {
+   "seed": 3,
+   "detector": "prior",
+   "c_fn": 10.0,
+   "true_prevalence": 0.003,
+   "cost_kept_threshold": 67.80139326128533,
+   "cost_reoptimised": 49.03430684456073,
+   "alert_rate_kept": 0.00769411271015895,
+   "alert_rate_reoptimised": 0.00395095920156634
+  },
+  {
+   "seed": 3,
+   "detector": "prior",
+   "c_fn": 10.0,
+   "true_prevalence": 0.01,
+   "cost_kept_threshold": 111.70755141256797,
+   "cost_reoptimised": 111.70755141256797,
+   "alert_rate_kept": 0.014217333088024859,
+   "alert_rate_reoptimised": 0.014217333088024859
+  },
+  {
+   "seed": 3,
+   "detector": "prior",
+   "c_fn": 10.0,
+   "true_prevalence": 0.03,
+   "cost_kept_threshold": 237.1537175590898,
+   "cost_reoptimised": 228.87183086434896,
+   "alert_rate_kept": 0.032855105596213165,
+   "alert_rate_reoptimised": 0.03485011084308889
+  },
+  {
+   "seed": 3,
+   "detector": "prior",
+   "c_fn": 10.0,
+   "true_prevalence": 0.1,
+   "cost_kept_threshold": 676.2152990719163,
+   "cost_reoptimised": 395.5629829510605,
+   "alert_rate_kept": 0.09808730937487224,
+   "alert_rate_reoptimised": 0.1272701766221023
+  },
+  {
+   "seed": 3,
+   "detector": "prior",
+   "c_fn": 100.0,
+   "true_prevalence": 0.001,
+   "cost_kept_threshold": 326.2659757144609,
+   "cost_reoptimised": 112.14841162762173,
+   "alert_rate_kept": 0.03249850821783393,
+   "alert_rate_reoptimised": 0.0058303354593401205
+  },
+  {
+   "seed": 3,
+   "detector": "prior",
+   "c_fn": 100.0,
+   "true_prevalence": 0.003,
+   "cost_kept_threshold": 347.97355438352605,
+   "cost_reoptimised": 230.6782824772522,
+   "alert_rate_kept": 0.03441308737751612,
+   "alert_rate_reoptimised": 0.009506516460652975
+  },
+  {
+   "seed": 3,
+   "detector": "prior",
+   "c_fn": 100.0,
+   "true_prevalence": 0.01,
+   "cost_kept_threshold": 423.95007972525406,
+   "cost_reoptimised": 423.95007972525406,
+   "alert_rate_kept": 0.04111411443640378,
+   "alert_rate_reoptimised": 0.04111411443640378
+  },
+  {
+   "seed": 3,
+   "detector": "prior",
+   "c_fn": 100.0,
+   "true_prevalence": 0.03,
+   "cost_kept_threshold": 641.0258664159055,
+   "cost_reoptimised": 643.9749512790097,
+   "alert_rate_kept": 0.060259906033225674,
+   "alert_rate_reoptimised": 0.0627149856221977
+  },
+  {
+   "seed": 3,
+   "detector": "prior",
+   "c_fn": 100.0,
+   "true_prevalence": 0.1,
+   "cost_kept_threshold": 1400.7911198331851,
+   "cost_reoptimised": 1153.5712825544817,
+   "alert_rate_kept": 0.1272701766221023,
+   "alert_rate_reoptimised": 0.14815180506153153
+  },
+  {
+   "seed": 4,
+   "detector": "carta",
+   "c_fn": 10.0,
+   "true_prevalence": 0.001,
+   "cost_kept_threshold": 12.339476266404999,
+   "cost_reoptimised": 3.69413099472587,
+   "alert_rate_kept": 0.0021895084631424018,
+   "alert_rate_reoptimised": 0.0012256393352140318
+  },
+  {
+   "seed": 4,
+   "detector": "carta",
+   "c_fn": 10.0,
+   "true_prevalence": 0.003,
+   "cost_kept_threshold": 13.123566194674977,
+   "cost_reoptimised": 13.123566194674977,
+   "alert_rate_kept": 0.004179039128973203,
+   "alert_rate_reoptimised": 0.004179039128973203
+  },
+  {
+   "seed": 4,
+   "detector": "carta",
+   "c_fn": 10.0,
+   "true_prevalence": 0.01,
+   "cost_kept_threshold": 15.867880943619893,
+   "cost_reoptimised": 15.867880943619893,
+   "alert_rate_kept": 0.011142396459381006,
+   "alert_rate_reoptimised": 0.011142396459381006
+  },
+  {
+   "seed": 4,
+   "detector": "carta",
+   "c_fn": 10.0,
+   "true_prevalence": 0.03,
+   "cost_kept_threshold": 23.708780226319657,
+   "cost_reoptimised": 24.779744788330575,
+   "alert_rate_kept": 0.03103770311768901,
+   "alert_rate_reoptimised": 0.03153690984004979
+  },
+  {
+   "seed": 4,
+   "detector": "carta",
+   "c_fn": 10.0,
+   "true_prevalence": 0.1,
+   "cost_kept_threshold": 51.151927715768835,
+   "cost_reoptimised": 43.29081319759596,
+   "alert_rate_kept": 0.10067127642176704,
+   "alert_rate_reoptimised": 0.10276064025512081
+  },
+  {
+   "seed": 4,
+   "detector": "carta",
+   "c_fn": 100.0,
+   "true_prevalence": 0.001,
+   "cost_kept_threshold": 33.65166196492089,
+   "cost_reoptimised": 15.975407825340323,
+   "alert_rate_kept": 0.004221154789647982,
+   "alert_rate_reoptimised": 0.0021895084631424018
+  },
+  {
+   "seed": 4,
+   "detector": "carta",
+   "c_fn": 100.0,
+   "true_prevalence": 0.003,
+   "cost_kept_threshold": 36.43885686250459,
+   "cost_reoptimised": 25.231357691556383,
+   "alert_rate_kept": 0.00621185146571814,
+   "alert_rate_reoptimised": 0.004659067328091001
+  },
+  {
+   "seed": 4,
+   "detector": "carta",
+   "c_fn": 100.0,
+   "true_prevalence": 0.01,
+   "cost_kept_threshold": 46.19403900404757,
+   "cost_reoptimised": 46.19403900404757,
+   "alert_rate_kept": 0.013179289831963694,
+   "alert_rate_reoptimised": 0.013179289831963694
+  },
+  {
+   "seed": 4,
+   "detector": "carta",
+   "c_fn": 100.0,
+   "true_prevalence": 0.03,
+   "cost_kept_threshold": 74.06598797988465,
+   "cost_reoptimised": 74.06598797988465,
+   "alert_rate_kept": 0.03308625659266527,
+   "alert_rate_reoptimised": 0.03308625659266527
+  },
+  {
+   "seed": 4,
+   "detector": "carta",
+   "c_fn": 100.0,
+   "true_prevalence": 0.1,
+   "cost_kept_threshold": 171.61780939531442,
+   "cost_reoptimised": 194.09010997996262,
+   "alert_rate_kept": 0.10276064025512081,
+   "alert_rate_reoptimised": 0.10740806042765445
+  },
+  {
+   "seed": 4,
+   "detector": "prior",
+   "c_fn": 10.0,
+   "true_prevalence": 0.001,
+   "cost_kept_threshold": 61.604746718999145,
+   "cost_reoptimised": 24.857905065620024,
+   "alert_rate_kept": 0.006423307371519686,
+   "alert_rate_reoptimised": 0.0019330338525696063
+  },
+  {
+   "seed": 4,
+   "detector": "prior",
+   "c_fn": 10.0,
+   "true_prevalence": 0.003,
+   "cost_kept_threshold": 74.89787217611332,
+   "cost_reoptimised": 53.06833885277404,
+   "alert_rate_kept": 0.008278285316470646,
+   "alert_rate_reoptimised": 0.0036485639233002167
+  },
+  {
+   "seed": 4,
+   "detector": "prior",
+   "c_fn": 10.0,
+   "true_prevalence": 0.01,
+   "cost_kept_threshold": 121.42381127601294,
+   "cost_reoptimised": 121.42381127601294,
+   "alert_rate_kept": 0.01477070812379901,
+   "alert_rate_reoptimised": 0.01477070812379901
+  },
+  {
+   "seed": 4,
+   "detector": "prior",
+   "c_fn": 10.0,
+   "true_prevalence": 0.03,
+   "cost_kept_threshold": 254.35506584715475,
+   "cost_reoptimised": 233.98801168395198,
+   "alert_rate_kept": 0.03332048757330862,
+   "alert_rate_reoptimised": 0.04665450459044841
+  },
+  {
+   "seed": 4,
+   "detector": "prior",
+   "c_fn": 10.0,
+   "true_prevalence": 0.1,
+   "cost_kept_threshold": 719.614456846151,
+   "cost_reoptimised": 345.0161494746308,
+   "alert_rate_kept": 0.09824471564659226,
+   "alert_rate_reoptimised": 0.11724876323643649
+  },
+  {
+   "seed": 4,
+   "detector": "prior",
+   "c_fn": 100.0,
+   "true_prevalence": 0.001,
+   "cost_kept_threshold": 224.55537838832328,
+   "cost_reoptimised": 125.66202624800685,
+   "alert_rate_kept": 0.021871412363547157,
+   "alert_rate_reoptimised": 0.00509353152213909
+  },
+  {
+   "seed": 4,
+   "detector": "prior",
+   "c_fn": 100.0,
+   "true_prevalence": 0.003,
+   "cost_kept_threshold": 255.50603958551943,
+   "cost_reoptimised": 238.7944632968552,
+   "alert_rate_kept": 0.023798227532696437,
+   "alert_rate_reoptimised": 0.020686955835388928
+  },
+  {
+   "seed": 4,
+   "detector": "prior",
+   "c_fn": 100.0,
+   "true_prevalence": 0.01,
+   "cost_kept_threshold": 363.8333537757061,
+   "cost_reoptimised": 363.8333537757061,
+   "alert_rate_kept": 0.030542080624718918,
+   "alert_rate_reoptimised": 0.030542080624718918
+  },
+  {
+   "seed": 4,
+   "detector": "prior",
+   "c_fn": 100.0,
+   "true_prevalence": 0.03,
+   "cost_kept_threshold": 673.3399657476679,
+   "cost_reoptimised": 561.6207848962671,
+   "alert_rate_kept": 0.049810232316211706,
+   "alert_rate_reoptimised": 0.05951996822346693
+  },
+  {
+   "seed": 4,
+   "detector": "prior",
+   "c_fn": 100.0,
+   "true_prevalence": 0.1,
+   "cost_kept_threshold": 1756.6131076495342,
+   "cost_reoptimised": 991.0891696308066,
+   "alert_rate_kept": 0.11724876323643649,
+   "alert_rate_reoptimised": 0.1583056850239176
+  }
+ ]
+}
