@@ -6,16 +6,13 @@ Code, result files and figure scripts for the paper
 
 The repository contains:
 
-1. a **de-duplicated benchmark** built from the public datasets used by Abibulaiev, Pukach and Vovk
-   (*Mach. Learn. Knowl. Extr.* 2026, 8, 25, <https://doi.org/10.3390/make8010025>): no canonical request
-   occurs in two splits;
-2. a **re-implementation of their hybrid ML/NLP pipeline** from the paper, used as the baseline (no code of
+1. a **re-implementation of their hybrid ML/NLP pipeline** from the paper, used as the baseline (no code of
    the original release is included or copied);
-3. **CARTA**, the proposed detector: fixpoint normalisation, character and structure-token text models,
+2. **CARTA**, the proposed detector: fixpoint normalisation, character and structure-token text models,
    endpoint-conditional parameter profiles, cross-fitted stacking with calibration chosen on training data,
    **Mondrian split-conformal risk tiers** whose false-positive budgets depend on business context, and
    cost-constrained alert thresholds;
-4. every script that produces the tables and figures of the paper, and the per-seed result files.
+3. every script that produces the tables and figures of the paper, and the per-seed result files.
 
 No dataset is redistributed here; the benchmark is rebuilt deterministically from the original files (see
 [Data](#data)).
